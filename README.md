@@ -15,6 +15,8 @@ Its **remote MCP server** lets an AI assistant (claude.ai, Claude Desktop, ChatG
 
 Full guide: https://gloriads.com/docs/api/connect-an-ai-assistant
 
+Not a customer yet? Ask [Gloriads' verified AI agent in ChatGPT](https://chatgpt.com/b/gloriads) about prices, features and which plan fits (for signed-in ChatGPT users). It answers about the product and sees no account; this server reads yours.
+
 ## What you can ask
 
 - "How did my ads do last month, and in which marketplace did I spend the most?"
