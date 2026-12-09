@@ -2,7 +2,7 @@
 
 [Gloriads](https://gloriads.com) is an Amazon Ads automation platform that creates, monitors and optimizes Sponsored Products, Sponsored Brands, Sponsored Display and Streaming TV campaigns for sellers, brands, authors and agencies, by rules you control.
 
-Its **remote MCP server** lets an AI assistant (claude.ai, Claude Desktop, ChatGPT, Claude Code, Cursor, VS Code or any MCP client) **read** your Amazon Ads account: results per marketplace and ad type, campaigns, ad groups, keywords and targets, ads, rules and their runs, and every change Gloriads made.
+Its **remote MCP server** lets an AI assistant (claude.ai, Claude Desktop, ChatGPT, Gemini, Grok, Claude Code, Gemini CLI, Cursor, VS Code or any MCP client) **read** your Amazon Ads account: results per marketplace and ad type, campaigns, ad groups, keywords and targets, ads, rules and their runs, and every change Gloriads made.
 
 | | |
 | --- | --- |
@@ -10,7 +10,7 @@ Its **remote MCP server** lets an AI assistant (claude.ai, Claude Desktop, ChatG
 | Transport | Streamable HTTP |
 | Official MCP Registry | `com.gloriads/amazon-ads` |
 | Access | **Read-only**: the server can change nothing in your account or at Amazon |
-| Sign-in | OAuth (claude.ai, ChatGPT) or an API key in `Authorization: Bearer <key>` |
+| Sign-in | OAuth (claude.ai, ChatGPT, Gemini, Grok, Gemini CLI) or an API key in `Authorization: Bearer <key>` |
 | Price | Included in every Gloriads plan and in the free trial |
 
 Full guide: https://gloriads.com/docs/api/connect-an-ai-assistant
@@ -36,6 +36,24 @@ Customize → Connectors → Add → **Add custom connector**: name `Gloriads`, 
 ### ChatGPT (paid plans, developer mode)
 
 Settings → turn on developer mode → Plugins → **New plugin**: name `Gloriads`, Server URL `https://gloriads.com/api/mcp`, Authentication **OAuth**, then sign in to Gloriads and click **Allow**.
+
+### Gemini
+
+On gemini.google.com: Settings → **Connected Apps** → Custom apps → **Add a custom app**, paste `https://gloriads.com/api/mcp`, click **Next**, then sign in to Gloriads and click **Allow**. It then works in the Gemini mobile app too.
+
+### Grok
+
+On grok.com: **Connect apps** → **Add a custom connector**: name `Gloriads`, Server URL `https://gloriads.com/api/mcp`, Headers empty, then **Add MCP**, sign in to Gloriads and click **Allow**. Grok's free plan is enough.
+
+### Gemini CLI
+
+This repository is a Gemini CLI extension (`gemini-extension.json`):
+
+```bash
+gemini extensions install https://github.com/gloriadscom/gloriads-mcp
+```
+
+The first call opens Gloriads in your browser (or run `/mcp auth gloriads`): sign in and click **Allow**. No key to copy. With an API key instead, see the [guide](https://gloriads.com/docs/api/connect-an-ai-assistant).
 
 ### Claude Code
 
