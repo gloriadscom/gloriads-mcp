@@ -1,0 +1,17 @@
+{
+  "name": "gloriads",
+  "owner": {
+    "name": "Gloriads",
+    "url": "https://gloriads.com"
+  },
+  "description": "Gloriads for Claude Code: the Amazon Ads MCP connector and 14 Amazon Ads skills.",
+  "plugins": [
+    {
+      "name": "gloriads",
+      "source": "./plugins/gloriads",
+      "description": "Amazon Ads in Claude Code: the Gloriads MCP connector (read your account, propose changes you approve) and 14 skills, from the weekly audit to negative n-grams, account cleanup and AMC journeys.",
+      "category": "marketing",
+      "tags": ["amazon-ads", "amazon-ppc", "mcp", "skills"]
+    }
+  ]
+}

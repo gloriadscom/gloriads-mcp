@@ -1,7 +1,7 @@
 {
   "name": "gloriads",
-  "version": "1.0.0",
-  "description": "Read your Amazon Ads from Gloriads: spend, sales, ACOS, campaigns, keywords, search terms, rules and activity, on every marketplace. Read-only; sign in with your Gloriads account.",
+  "version": "1.1.0",
+  "description": "Your Amazon Ads in Gloriads: spend, sales, ACOS, campaigns, keywords, search terms, budgets, rules and activity, on every marketplace. Read-only by default; switched to read and write in Gloriads, it proposes changes you approve. Sign in with your Gloriads account.",
   "mcpServers": {
     "gloriads": {
       "httpUrl": "https://gloriads.com/api/mcp"

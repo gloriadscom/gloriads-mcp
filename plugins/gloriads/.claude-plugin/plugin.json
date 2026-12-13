@@ -1,0 +1,18 @@
+{
+  "name": "gloriads",
+  "version": "1.0.0",
+  "description": "Amazon Ads in Claude Code. The Gloriads MCP connector reads every marketplace and ad type of your account and proposes changes you approve; 14 skills run the weekly audit, wasted spend, negative n-grams, search term harvest, break-even bids, placements, daily and monthly budgets, ACOS diagnosis, rules audit, account cleanup, product launch, AMC shopper journeys and client report. The skills also work without an account, on reports exported from the Amazon Ads console.",
+  "author": {
+    "name": "Gloriads",
+    "url": "https://gloriads.com"
+  },
+  "homepage": "https://gloriads.com/amazon-ads-mcp/skills",
+  "repository": "https://github.com/gloriadscom/gloriads-mcp",
+  "license": "MIT",
+  "keywords": ["amazon-ads", "amazon-ppc", "amazon-advertising", "mcp", "sponsored-products", "acos", "kdp", "agency"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://gloriads.com/docs/api/connect-an-ai-assistant",
+  "supportUrl": "https://gloriads.com/contact",
+  "privacyPolicyUrl": "https://gloriads.com/privacy",
+  "termsOfServiceUrl": "https://gloriads.com/terms"
+}
