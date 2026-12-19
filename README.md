@@ -29,6 +29,8 @@ Full guide: https://gloriads.com/docs/api/connect-an-ai-assistant
 
   Then `/mcp` → **gloriads** → **Authenticate**: sign in to Gloriads and click **Allow**.
 
+- **Grok Build, Grok Bot and Cursor**: the same plugin, with two rules (read first, change only by approved proposal; the guardrails on bids, budgets, negatives and archives) and an `amazon-ads-manager` subagent. Add it from the Plugins marketplace (search "Gloriads"), or as a team marketplace from this repository (`.cursor-plugin/marketplace.json`). Sign in to Gloriads and click **Allow** when the gloriads server asks.
+
 Every other client: see [Connect it by hand](#connect-it-by-hand).
 
 ## What you can ask
@@ -80,7 +82,7 @@ Fourteen ready-made skills turn your assistant into an Amazon Ads analyst. They 
 | `amazon-ads-amc-journeys` | Amazon Marketing Cloud questions (paths, time to purchase, new to brand) and the audiences they lead to |
 | `amazon-ads-client-report` | An agency's monthly client report in plain language |
 
-The skills live in [`plugins/gloriads/skills/`](plugins/gloriads/skills/). Install them with the Claude Code plugin above, or download them as ZIPs for claude.ai, ChatGPT and Codex from https://gloriads.com/amazon-ads-mcp/skills.
+The skills live in [`plugins/gloriads/skills/`](plugins/gloriads/skills/). Install them with the Claude Code or the Grok/Cursor plugin above, or download them as ZIPs for claude.ai, ChatGPT and Codex from https://gloriads.com/amazon-ads-mcp/skills.
 
 ## Connect it by hand
 

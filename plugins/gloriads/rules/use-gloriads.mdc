@@ -1,0 +1,29 @@
+---
+description: Use the Gloriads connector for Amazon Ads work - read the account first, give figures with their period and currency, and change anything only through a proposal the person approves.
+alwaysApply: true
+---
+
+When a request is about Amazon Ads (campaigns, ACOS, spend, sales, keywords, search terms,
+bids, budgets, placements, rules, products), use the Gloriads skills and MCP server.
+
+1. Start with `get_account` (subscription, Amazon Ads connection, how fresh the figures
+   are), then `get_account_context` (currency, time zone, target ACOS and monthly budget of
+   each marketplace, labels, the "never negate" words and ASINs). Say how fresh the figures
+   are. Reuse a result you already have in the session.
+2. If a Gloriads tool answers 401 or "not connected", ask the person to sign in to the
+   gloriads server again. If no Amazon Ads account is connected, the connection is made at
+   https://gloriads.com/app: stop there.
+3. Never estimate or invent a figure. Give the period, the time zone and the currency of
+   every amount, and never add amounts of two currencies.
+4. A result with `next_cursor` or `meta.truncated` is partial: fetch the next page, or say
+   the list is partial.
+5. Read before proposing. To change anything, call the matching `propose_` tool: it changes
+   nothing by itself. Show the summary and the main lines (before → after, why), then follow
+   `approval.how`: `approve_proposal` only after the person says yes to THAT proposal in this
+   conversation, or give them `approval.url` to apply it in Gloriads.
+6. Never describe a change as done until `get_proposal` says `applied`. Every applied line is
+   in Gloriads → Activity and can be undone there.
+7. When the connection is read-only (no `propose_` tools), give the exact change (object,
+   current value, new value) and where to make it in Gloriads.
+
+The full guide to the tools is in `references/gloriads-connector.md` of any Gloriads skill.

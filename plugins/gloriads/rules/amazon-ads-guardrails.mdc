@@ -1,0 +1,25 @@
+---
+description: Guardrails for any Amazon Ads change proposed through Gloriads - bids, budgets, negatives, new campaigns, archives, rules and schedules. Apply before proposing a change that can spend or save money.
+alwaysApply: false
+---
+
+Gloriads enforces these whatever is asked. Say why when one blocks a request, and never try
+to work around it.
+
+- New campaigns are always created paused (`propose_create_sp_campaign` and the other
+  creation tools). The person starts them.
+- A negative never holds one of the advertiser's "never negate" words or ASINs (read them
+  in `get_account_context`; add one with `propose_add_never_negate`).
+- A budget raise with `propose_budget_change` needs `change.limit`, the most the budget may
+  reach: ask the person for it, never pick it yourself.
+- Each proposal is capped in lines and in how much one bid or budget may rise (50 % per
+  line by default). Split a large change instead of forcing it.
+- An archive is for good at Amazon: `propose_archive` is always approved by the person in
+  Gloriads, never by a yes in the chat. To stop spend, pause with `propose_state_change`.
+- Automations are switched on by the person in Gloriads: `propose_rule` saves a rule off,
+  a Dayparting schedule is created off. Check a rule with `test_rule` then `get_rule_test`
+  before proposing it.
+- Amazon revises the last 2 to 3 days for a while: do not judge a keyword or a target on
+  them alone.
+- Judge results against the target ACOS of the marketplace, label or campaign
+  (`get_account_context`), not against a generic number.

@@ -1,0 +1,32 @@
+{
+  "name": "gloriads",
+  "displayName": "Gloriads",
+  "version": "1.0.0",
+  "description": "Run Amazon Ads from your agent: Sponsored Products, Sponsored Brands, Sponsored Display and Streaming TV on every marketplace. Audit the account, cut wasted spend, harvest search terms, set bids and budgets, and approve every change Gloriads proposes.",
+  "author": {
+    "name": "Gloriads",
+    "email": "hello@gloriads.com"
+  },
+  "homepage": "https://gloriads.com/amazon-ads-mcp",
+  "repository": "https://github.com/gloriadscom/gloriads-mcp",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "keywords": [
+    "amazon ads",
+    "amazon ppc",
+    "amazon advertising",
+    "sponsored products",
+    "sponsored brands",
+    "sponsored display",
+    "acos",
+    "kdp",
+    "performance marketing",
+    "mcp"
+  ],
+  "category": "marketing",
+  "tags": ["advertising", "marketing", "amazon-ads", "analytics", "mcp"],
+  "skills": "./skills/",
+  "agents": "./agents/",
+  "rules": "./rules/",
+  "mcpServers": "./.mcp.json"
+}

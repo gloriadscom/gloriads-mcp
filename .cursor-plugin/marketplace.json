@@ -1,0 +1,19 @@
+{
+  "name": "gloriads",
+  "owner": {
+    "name": "Gloriads",
+    "email": "hello@gloriads.com"
+  },
+  "metadata": {
+    "description": "Gloriads for Grok Build, Grok Bot and Cursor: the Amazon Ads MCP connector, Amazon Ads skills, rules and an Amazon Ads manager agent."
+  },
+  "plugins": [
+    {
+      "name": "gloriads",
+      "source": "plugins/gloriads",
+      "description": "Run Amazon Ads from your agent: Sponsored Products, Sponsored Brands, Sponsored Display and Streaming TV on every marketplace. Audit the account, cut wasted spend, harvest search terms, set bids and budgets, and approve every change Gloriads proposes.",
+      "category": "marketing",
+      "tags": ["advertising", "marketing", "amazon-ads", "analytics", "mcp"]
+    }
+  ]
+}

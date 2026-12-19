@@ -23,6 +23,15 @@ Then run `/mcp`, pick **gloriads** and **Authenticate**: Gloriads opens in your 
 sign in and click **Allow**. No key to copy. With an API key instead (Settings → API in
 Gloriads), see https://gloriads.com/docs/api/connect-an-ai-assistant.
 
+### Grok Build, Grok Bot and Cursor
+
+The same folder is a Grok Build / Cursor plugin (`.cursor-plugin/plugin.json`): the
+connector, the skills, two rules (`rules/use-gloriads.mdc`, always on: read the account
+first, change only through a proposal you approve; `rules/amazon-ads-guardrails.mdc`:
+bids, budgets, negatives, new campaigns, archives) and the `amazon-ads-manager` subagent.
+Add **Gloriads** from the Plugins marketplace, then sign in to Gloriads and click **Allow**
+when the gloriads server asks.
+
 ## Use
 
 Ask in plain words ("audit my Amazon ads for this week", "which search terms should I
