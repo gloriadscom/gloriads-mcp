@@ -1,5 +1,7 @@
 # Gloriads MCP server — Amazon Ads for AI agents
 
+[![MCP Badge](https://lobehub.com/badge/mcp/gloriadscom-gloriads-mcp)](https://lobehub.com/mcp/gloriadscom-gloriads-mcp)
+
 [Gloriads](https://gloriads.com) is an Amazon Ads automation platform that creates, monitors and optimizes Sponsored Products, Sponsored Brands, Sponsored Display and Streaming TV campaigns for sellers, brands, authors and agencies, by rules you control or through your own AI agent, such as Claude or ChatGPT, with your approval.
 
 Its **remote MCP server** lets your AI assistant (Claude, ChatGPT, Gemini, Grok, Claude Code, Codex, Cursor, VS Code or any MCP client) **read your whole Amazon Ads account** and, when you allow it, **propose changes that you approve**: nothing changes until you say yes, every change is logged and can be undone in one click.
